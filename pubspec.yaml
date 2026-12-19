@@ -1,0 +1,16 @@
+name: codigo_de_barras_br
+description: Calcule e valide o dígito verificador de códigos de barras EAN-13 e EAN-8 em Dart, sem dependências, para testes e desenvolvimento.
+version: 1.0.0
+homepage: https://utiliprobr.com
+repository: https://github.com/brutilipro-debug/codigo-de-barras-br
+topics:
+  - barcode
+  - ean
+  - validation
+  - brasil
+
+environment:
+  sdk: ^3.0.0
+
+dev_dependencies:
+  test: ^1.24.0
